@@ -4,18 +4,18 @@ FastMCP 3.1.0 MCP for Noetix Bumi humanoid — hero specs, OSS links, fleet virt
 
 ## Usage
 
-Add to \claude_desktop_config.json\:
-\\\json
+Add to `claude_desktop_config.json`:
+```json
 {
   "mcpServers": {
     "bumi-mcp": {
       "command": "uv",
-      "args": ["run", "--directory", "\D:\Dev\repos\bumi-mcp", "python", "-m", "bumi_mcp"],
-      "env": { "PYTHONPATH": "\D:\Dev\repos\bumi-mcp/src" }
+      "args": ["run", "--directory", "${__dirname}", "python", "-m", "bumi_mcp"],
+      "env": { "PYTHONPATH": "${__dirname}/src" }
     }
   }
 }
-\\\
+```
 
 ## Tools
 
